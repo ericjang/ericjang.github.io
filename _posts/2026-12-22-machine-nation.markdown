@@ -18,7 +18,7 @@ We are so fortunate to be alive in a time of new discovery and diffusion of this
 
 The data mixture and training recipe of generally intelligent models may evolve to resemble those of self-hosted compilers.
 
-Pretend we are trying to design a programming language called Quenya. To write software in Quenya, we need a Quenya compiler that can translate high-level intent into low-level source code to be executed by a computer. The first compiler for Quenya is written in an existing language (C or C++) and compiled into a functioning executable with a C/C++ compiler (e.g., `gcc quenya_compiler.c -o qcc`). The result is an executable like `qcc` that can compile `hello_world_quenya.q` into executables.
+Pretend we are trying to design a programming language called Quenya. To write software in Quenya, we need a Quenya compiler that can translate high-level intent into low-level source code to be executed by a computer. The first compiler for Quenya is written in an existing language (C or C++) and compiled into a functioning executable with a C/C++ compiler (e.g., `gcc quenya_compiler.c -o qcc`). The result is an executable like `qcc` that can compile programs like `hello_world_quenya.q` into executables.
 
 `qcc` can then be rewritten in Quenya itself and compiled using the `qcc` compiler, producing `qcc_v2`: `qcc quenya_compiler.q -o qcc_v2`. At this point, the compiler is considered “self-hosting”: the compiler for the language is written in the language itself, and we no longer need to deal with C/C++ or its dependencies in order to further improve the Quenya compiler.
 
